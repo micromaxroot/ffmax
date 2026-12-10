@@ -1,0 +1,15 @@
+MICROMAX V2.14 - ORIGINAL GITHUB RELEASE
+
+Repository: https://github.com/micromaxroot/ffmax
+Branch: main
+Upload the releases/ folder to the repository root, preserving its path:
+releases/2c67f6928867813b392d7b9d68ccfcffb9623851f7a3488c0f3a49c0043f66c3/MicroMaxStreamer.sh
+
+Upload the extracted folder contents, not this ZIP as a single file.
+This is a repository file, not a GitHub Releases page attachment.
+Do not edit or rename the original Streamer file or its hash folder.
+No Start SH is needed in this GitHub package.
+SHA-256: 2c67f6928867813b392d7b9d68ccfcffb9623851f7a3488c0f3a49c0043f66c3
+Bytes: 16121555
+Raw download URL:
+https://raw.githubusercontent.com/micromaxroot/ffmax/main/releases/2c67f6928867813b392d7b9d68ccfcffb9623851f7a3488c0f3a49c0043f66c3/MicroMaxStreamer.sh
